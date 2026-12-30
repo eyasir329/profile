@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOP-Net by Eyasir Ahamed</title>
+<meta name="description" content="My thesis: a small neural network that detects driver fatigue from a wearable brain-signal sensor, tested on people it had never seen.">
+<link rel="canonical" href="https://eyasir329.github.io/profile/work/dop-net/">
+<meta property="og:title" content="DOP-Net by Eyasir Ahamed"><meta property="og:description" content="My thesis: a small neural network that detects driver fatigue from a wearable brain-signal sensor, tested on people it had never seen."><meta property="og:type" content="website"><meta property="og:url" content="https://eyasir329.github.io/profile/work/dop-net/"><meta property="og:image" content="https://eyasir329.github.io/profile/assets/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffcc1a">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/app.js" defer></script>
+</head>
+<body class="study">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="home" href="../../">Eyasir Ahamed</a><nav aria-label="Lines"><a class="projects" href="../../#projects">Projects</a><a class="socratic" href="../../#socratic">SocraticStep</a><a class="contests" href="../../#contests">Contests</a><a class="study on" href="../../#study">Study</a></nav><a class="cta" href="../../#contact">Contact</a><button class="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg></button></header>
+<main id="main">
+<article>
+<div class="board stop-board"><div class="wrap"><h1>DOP-Net</h1><p class="role">Detecting driver fatigue from brain signals</p></div></div>
+
+<div class="wrap detail">
+<div class="facts"><dl><div><dt>When</dt><dd>September 2026</dd></div><div><dt>My part</dt><dd>Author, B.Sc. thesis</dd></div><div><dt>Built with</dt><dd>Python, PyTorch, EEG signal processing, Statistics</dd></div></dl></div>
+<div class="story"><p class="lede">My thesis: a small neural network that detects driver fatigue from a wearable brain-signal sensor, tested on people it had never seen.</p>
+
+<h2>The problem</h2><p>A sensor that could warn a tired driver has to be something people will wear. Headbands and earpieces sit differently on every head, and that changes the signal from one person to the next.</p>
+<h2>The idea</h2><p>Most models look at how strong each brain rhythm is. DOP-Net also looks at how much that strength moves up and down. A badly seated electrode scales the whole signal, and that scaling cancels out of the movement, so the feature doesn’t depend on how well the sensor sits.</p>
+<h2>The result</h2><figure class="bars"><dl><div class="hero"><dt>DOP-Net</dt><dd><span style="--v:81.4%"></span><b>62.2%</b></dd></div><div><dt>ShallowConvNet</dt><dd><span style="--v:68.3%"></span><b>60.3%</b></dd></div><div><dt>EEGNet</dt><dd><span style="--v:57.3%"></span><b>58.6%</b></dd></div><div><dt>Band-power SVM</dt><dd><span style="--v:15.3%"></span><b>52.3%</b></dd></div></dl><figcaption>Balanced accuracy on unseen people. The bars start at 50%, which is what guessing gives</figcaption></figure>
+<h2>How it was tested</h2><ul><li>84 people from three public datasets</li><li>Always tested on a person the model hadn’t trained on</li><li>Four sensor positions and five random starts, so 1,680 evaluations for each model</li><li>The gain over EEGNet is 3.6 points, far beyond what chance explains (p = 4.3 × 10⁻¹⁹)</li></ul>
+<h2>Where it stops working</h2><p>On two datasets it had never seen, every model fell close to guessing, and DOP-Net lost its lead. Around a quarter of people never rose above 55%. The result holds for new people in the datasets I studied, and it says nothing sure about a new sensor setup.</p>
+<h2>Supervisor</h2><p>Abdullah Al Shiam, Assistant Professor, Netrokona University.</p></div>
+</div>
+<nav class="wrap ends" aria-label="Previous and next stop"><a href="../../#study"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span><small>Back to</small>the map</span></a></nav>
+</article>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p>I’m open to software engineer roles, including internships. DevOps, QA and AI work interest me too.</p><p class="mail"><a href="mailto:eyasir329@gmail.com">eyasir329@gmail.com</a></p><div class="links"><a href="https://github.com/eyasir329">GitHub</a><a href="https://www.linkedin.com/in/eyasir329/">LinkedIn</a><a href="https://codeforces.com/profile/eyasir329">Codeforces</a><a href="https://leetcode.com/u/eyasir329/">LeetCode</a><a href="https://atcoder.jp/users/eyasir329">AtCoder</a><a href="https://www.codechef.com/users/eyasir329">CodeChef</a><a href="../../files/Eyasir-Ahamed-Resume.pdf">Resume (PDF)</a></div></div></footer>
+</body>
+</html>

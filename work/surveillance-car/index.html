@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surveillance Car by Eyasir Ahamed</title>
+<meta name="description" content="A Wi-Fi car with a camera that pans and tilts. You drive it from a web page by touch, mouse or keyboard.">
+<link rel="canonical" href="https://eyasir329.github.io/profile/work/surveillance-car/">
+<meta property="og:title" content="Surveillance Car by Eyasir Ahamed"><meta property="og:description" content="A Wi-Fi car with a camera that pans and tilts. You drive it from a web page by touch, mouse or keyboard."><meta property="og:type" content="website"><meta property="og:url" content="https://eyasir329.github.io/profile/work/surveillance-car/"><meta property="og:image" content="https://eyasir329.github.io/profile/assets/img/share.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffcc1a">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="../../assets/style.css">
+<script src="../../assets/app.js" defer></script>
+</head>
+<body class="projects">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><a class="home" href="../../">Eyasir Ahamed</a><nav aria-label="Lines"><a class="projects on" href="../../#projects">Projects</a><a class="socratic" href="../../#socratic">SocraticStep</a><a class="contests" href="../../#contests">Contests</a><a class="study" href="../../#study">Study</a></nav><a class="cta" href="../../#contact">Contact</a><button class="theme" type="button" aria-label="Switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z"/></svg></button></header>
+<main id="main">
+<article>
+<div class="board stop-board"><div class="wrap"><h1 class="long">Surveillance Car</h1><p class="role">A camera car you drive from a web page</p></div></div>
+<div class="wrap"><nav class="strip" aria-label="Other stops on the Projects line"><ol><li><a href="../neupc/">NEUPC</a></li><li><a href="../profile-system/">Profile System</a></li><li class="here"><a href="../surveillance-car/" aria-current="page">Surveillance Car</a></li><li><a href="../contest-env/">contest_env</a></li><li><a href="../doc-to-markdown/">doc-to-markdown</a></li><li><a href="../tourmate/">Tourmate</a></li><li><a href="../eduflow329/">Eduflow329</a></li></ol></nav></div>
+<div class="wrap detail">
+<div class="facts"><dl><div><dt>When</dt><dd>2024 to 2025</dd></div><div><dt>My part</dt><dd>Builder</dd></div><div><dt>Built with</dt><dd>ESP32-CAM, Arduino C++, Node.js, Python, Docker</dd></div></dl><div class="links"><a href="https://github.com/eyasir329/surveillanceCar_using_esp32">Read the code</a></div></div>
+<div class="story"><p class="lede">A Wi-Fi car with a camera that pans and tilts. You drive it from a web page by touch, mouse or keyboard.</p>
+<img src="../../assets/img/surveillance-car.webp" width="900" height="912" alt="The finished car: a four-wheel chassis with lit headlights, an ESP32 camera on a pan-tilt mount and a large antenna" decoding="async">
+<h2>How it fits together</h2><p>The browser talks only to a small Node.js server. The server checks each command, passes it to the car over Wi-Fi, and passes the live video back. It uses no npm packages.</p>
+<h2>Stopping safely</h2><p>Holding a drive button repeats the command about every 200 ms, and letting go sends a stop. Commands go one at a time, so an old “forward” can’t arrive after a “stop”. If commands stop coming because a tab was closed or Wi-Fi was lost, the car stops its motor after 600 ms.</p>
+<h2>Driving without the car</h2><p>The simulator is written in Python and speaks the same protocol as the car. It draws a road that follows the steering, speed and camera angle. The picture of the dashboard on this page was taken with it.</p><img src="../../assets/img/car-dashboard.webp" width="900" height="909" alt="The dashboard in a browser: a live view of a road, with camera controls and drive controls below it" loading="lazy" decoding="async">
+<h2>Parts</h2><ul><li>ESP32-CAM board with an external antenna</li><li>L298N motor driver and a DC motor</li><li>Three servos: steering, camera pan and camera tilt</li><li>Four-wheel chassis with battery and headlights</li></ul>
+<h2>What it can’t do</h2><p>One person can watch the video at a time, and the car doesn’t drive itself. It started as a third-year microcontroller lab project, and the repository keeps five earlier versions of the driving code.</p></div>
+</div>
+<nav class="wrap ends" aria-label="Previous and next stop"><a href="../profile-system/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span><small>Previous stop</small>Profile System</span></a><a class="next" href="../contest-env/"><span><small>Next stop</small>contest_env</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a></nav>
+</article>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p>I’m open to software engineer roles, including internships. DevOps, QA and AI work interest me too.</p><p class="mail"><a href="mailto:eyasir329@gmail.com">eyasir329@gmail.com</a></p><div class="links"><a href="https://github.com/eyasir329">GitHub</a><a href="https://www.linkedin.com/in/eyasir329/">LinkedIn</a><a href="https://codeforces.com/profile/eyasir329">Codeforces</a><a href="https://leetcode.com/u/eyasir329/">LeetCode</a><a href="https://atcoder.jp/users/eyasir329">AtCoder</a><a href="https://www.codechef.com/users/eyasir329">CodeChef</a><a href="../../files/Eyasir-Ahamed-Resume.pdf">Resume (PDF)</a></div></div></footer>
+</body>
+</html>
